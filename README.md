@@ -12,6 +12,6 @@ after ep 9, Ribbit is me canon
 
 int with me, just don't friend me tyyy <3
 
-Romans 12:3 >>
+Romans 12:2 >>
 
 <img width="236" height="236" alt="fee5bb942bd2dd28fc4f63efa0e3ad9f" src="https://github.com/user-attachments/assets/b3b4d3ad-844a-4566-97a3-ca6202498a8d" />
